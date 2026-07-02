@@ -1,0 +1,7 @@
+criar os modos
+facil, medio, dificil
+ao clicar no botao, muda de modo
+existe uma variavel global para cada dificuldade
+uma variavel pro modo de dificuldade
+a variavel de modo troca de valor para uma das 3 variaveis
+os objs pegam o valor da dificuldade e fazem suas modificações

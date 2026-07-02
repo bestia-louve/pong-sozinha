@@ -1,0 +1,1 @@
+global.um_jogador = !global.um_jogador;
